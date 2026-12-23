@@ -91,12 +91,12 @@ python examples/call_helium.py
 
 | 仓库 | 星标 | 语言 | 简介 |
 | --- | ---: | --- | --- |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,206 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your terminal. |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,204 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your terminal. |
 | [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) | 24,297 | — | A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌… |
 | [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18,303 | Jupyter Notebook | Examples and guides for using the Gemini API |
 | [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | 18,160 | Jupyter Notebook | Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform |
 | [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | 14,142 | TypeScript | 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images,… |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 8,422 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 8,424 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 7,845 | Python | Skills for the Gemini API, SDK and model/agent interactions |
 | [jacob-bd/gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | 6,772 | Python | Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protoc… |
 | [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | 5,629 | Go | An (experimental) CLI for the Gemini API |

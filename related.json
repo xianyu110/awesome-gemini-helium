@@ -1,13 +1,13 @@
 {
   "repo": "xianyu110/awesome-gemini-helium",
-  "updated_at": "2026-12-23T14:56:23Z",
+  "updated_at": "2026-12-23T15:01:11Z",
   "count": 16,
   "total_stars": 230445,
   "repos": [
     {
       "full_name": "google-gemini/gemini-cli",
       "html_url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110206,
+      "stars": 110204,
       "language": "TypeScript",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "topics": [
@@ -101,7 +101,7 @@
     {
       "full_name": "google-gemini/demolab",
       "html_url": "https://github.com/google-gemini/demolab",
-      "stars": 8422,
+      "stars": 8424,
       "language": "JavaScript",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "topics": [],
