@@ -1,1 +1,99 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiMg4pqhIEF3ZXNvbWUgR2VtaW5pIEhlbGl1bQoKKipHZW1pbmkgSGVsaXVtIOS4reaWh+WunuaImOebruW9lSDCtyDlubbooYzlrZDku6PnkIYgLyBDb21wdXRlciBVc2UgLyDpq5jpopHkvY7miJDmnKzot6/nlLEgLyDlj6/ov5DooYznpLrkvosqKgoKWyFbR0FdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR0EtMjAyNi0tMTItLTE4LTM0ZDM5OSldKCMt5Li65LuA5LmI5pivLWhlbGl1bSkKWyFbMU0gQ29udGV4dF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9Db250ZXh0LTFNLTI1NjNlYildKCMt6YCf6KeIKQpbIVtUcnlBbGxBUEkg5a6e5rWLXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1RyeUFsbEFQSS04LjklRTQlQkElQkYlRTglQjAlODMlRTclOTQlQTgtMDU5NjY5KV0oIy3lrp7mtYvlhaXlj6MtLXRyeWFsbGFwaSkKWyFbTGljZW5zZTogTUlUXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0xpY2Vuc2UtTUlULXllbGxvdy5zdmcpXShMSUNFTlNFKQoKW+S4reaWh10oIy3kuK3mlocpIMK3IFtFbmdsaXNoXSgjLWVuZ2xpc2gpIMK3IFvmoYjkvovkuI7mj5DnpLror41dKCMt57K+6YCJ5Zy65pmv5LiO5o+Q56S66K+NKSDCtyBb5qih5Z6L6Lev55SxXSgjLeaooeWei+i3r+eUseS4juWvueavlCkKCjwvZGl2PgoKLS0tCgojIyDwn4eo8J+HsyDkuK3mlocKCj4gIyMjIPCfmoAg5Zyo5ZOq6YeM55So77yI5bey5a6e5rWL5Y+v55So77yJCj4KPiAtICoqVHJ5QWxsQVBJIOe7n+S4gOWFpeWPoyoq77yaPGh0dHBzOi8vdHJ5YWxsYXBpLmNvbS8+IO+8iE9wZW5BSSDlhbzlrrnvvIxgaHR0cHM6Ly90cnlhbGxhcGkuY29tL3YxYO+8m+WbveWGheiKgueCuSBgaHR0cHM6Ly9hcGkudHJ5YWxsYXBpLmNvbS92MWDvvIkKPiAtICoqSGVsaXVtIOWunua1i+S4k+mhtSoq77yaW2dlbWluaS1oZWxpdW0g5qih5Z6L6aG177yI5Lu35qC8IC8g5YiG57uE5YCN546HIC8g5o6l5Y+j77yJXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ2VtaW5pLWhlbGl1bS5odG1sKQo+IC0gKioyNzgg5qih5Z6L5a6e5rWL5rGH5oC7KirvvJo8aHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvPgoKIyMjIOS4uuS7gOS5iOaYryBIZWxpdW0KCkdvb2dsZSDkuo4gKioyMDI2LTEyLTE4Kiog5a6j5biDIGBnZW1pbmktaGVsaXVtYCDmraPlvI8gR0HvvIjmjqXmm78gYGdlbWluaS00LWh5ZHJvZ2VuYO+8ie+8jOWcqCBHb29nbGUgQUkgU3R1ZGlvIOWFjei0uS/ku5jotLnmoaPkuI4gR2VtaW5pIEFQSe+8iEludGVyYWN0aW9ucyBBUEnjgIFgZ2VuZXJhdGVDb250ZW50YO+8ieWQjOatpeW8gOaUvuOAguWumOaWueWumuS9jemdnuW4uOaYjuehru+8mioq6auY6aKR44CB5aSn5om56YeP5bel5L2c6LSf6L2944CB5bm26KGM5a2Q5Luj55CG44CBQ29tcHV0ZXIgVXNl44CB57yW56CB5LiO5aSN5p2C5pel5bi45Lu75YqhKirvvIzlubbku6XpgJ/luqbkuI7miJDmnKzmlYjnjoflj5bog5zvvIjnrKzkuInmlrnmtYvlvpfnuqYgMjQwIHRvay9z77yJ44CCCgpBcnRpZmljaWFsIEFuYWx5c2lzIOaZuuiDveaMh+aVsCB2NS4xIOe7mSBIZWxpdW0gKio1NS4wIOWIhioq77yM5LiOIEdlbWluaSA0IENhcmJvbiDlkIzliIbvvIzkvYbljZXku7vliqHmiJDmnKzmmL7okZfmm7TkvY7vvJtUcnlBbGxBUEkg56uZ5YaF57uf6K6h5pi+56S677yM5LiK5p625pWw5pel5Y2z57Sv6K6hICoqOC45IOS6vyoq5qyh6LCD55So77yM5piv5pys5a2j5bqm5pyA5b+r6LW36YeP55qE5paw5qih5Z6L5LmL5LiA44CCCgojIyMg6YCf6KeICgp8IOaooeWeiyBJRCB8IOWOguWVhiB8IOS4iuaetuaXpeacnyB8IOermeWGhSB1bml0X3ByaWNlIHwg5YiG57uE5YCN546HKOWFpS/lh7opIHwg6IO95Yqb5qCH562+IHwg5a6e5rWL5LiT6aG1IHwKfC0tLXwtLS18LS0tfC0tLTp8LS0tfC0tLXwtLS18CnwgYGdlbWluaS1oZWxpdW1gIHwgR29vZ2xlIHwgMjAyNi0xMi0xOSB8ICQxLjUgfCAwLjc1IC8gNSB8IOWvueivnSzor4blm74s5bel5YW3LDFNIHwgW+afpeeci10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dlbWluaS1oZWxpdW0uaHRtbCkgfAp8IGBnZW1pbmktNC1oeWRyb2dlbmAgfCBHb29nbGUgfCAyMDI2LTExLTEzIHwgJDEuNSB8IDAuNzUgLyA1IHwg5a+56K+dLOivhuWbvizlt6XlhbcsMU0s6IGU572RIHwgW+afpeeci10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dlbWluaS00LWh5ZHJvZ2VuLmh0bWwpIHwKfCBgZ2VtaW5pLTQtY2FyYm9uYCB8IEdvb2dsZSB8IDIwMjYtMTEtMTEgfCAkNCB8IDIgLyA1IHwg5a+56K+dLOivhuWbvizlt6XlhbcsMU0s6IGU572RIHwgW+afpeeci10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dlbWluaS00LWNhcmJvbi5odG1sKSB8CnwgYGdlbWluaS00LW5lb25gIHwgR29vZ2xlIHwgMjAyNi0xMS0xOSB8ICQzIHwgMS41IC8gNSB8IOWvueivnSzor4blm74s5bel5YW3LDFNLOiBlOe9kSB8IFvmn6XnnItdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nZW1pbmktNC1uZW9uLmh0bWwpIHwKfCBgZGVlcHNlZWstdjQuMS1mbGFzaC0xMjE0YCB8IERlZXBTZWVrIHwgMjAyNi0xMi0xNiB8ICQwLjMgfCAwLjE1IC8gNCB8IOWvueivnSzlt6Xlhbcs5oCd6ICDLOivhuWbviwxTSB8IFvmn6XnnItdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9kZWVwc2Vlay12NC4xLWZsYXNoLTEyMTQuaHRtbCkgfAoKPiAqKuWPo+W+hOaPkOmGkioq77ya6KGo5LitIGB1bml0X3ByaWNlYCDkuI7liIbnu4TlgI3njofmnaXoh6ogVHJ5QWxsQVBJIOWunua1i+W/q+eFp++8iDIwMjYtMTItMjPvvInvvIzlrp7pmYXmiaPotLkgPSBgdW5pdF9wcmljZWAgw5cg5Luk54mM5YiG57uE5YCN546H77yb56ys5LiJ5pa55qac5Y2V5Lit55qE44CMJDMvMU3jgI3nrYnmlbDlrZfmmK/ljoLllYYv6K+E5rWL5Y+j5b6E77yM5Lik6ICF5LiN6KaB55u05o6l5re3566X44CC5LulIFtIZWxpdW0g5a6e5rWL5LiT6aG1XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ2VtaW5pLWhlbGl1bS5odG1sKSDkuI7osIPnlKjlvZPml6XpobXpnaLkuLrlh4bjgIIKCiMjIyBHb29nbGUg5a6Y5pa55pu05paw6KaB54K577yIMTItMTjvvIkKCi0gYGdlbWluaS1oZWxpdW1gIOWcqOWFjei0ueS4juS7mOi0ueWxgiBHQe+8jOaUr+aMgSBJbnRlcmFjdGlvbnMgQVBJIOS4jiBgZ2VuZXJhdGVDb250ZW50YOOAggotIOWumuS9jeaJv+aOpSBgZ2VtaW5pLTQtaHlkcm9nZW5g77yM6Z2i5ZCRIGhpZ2gtdm9sdW1lIHdvcmtsb2Fkc+OAgXBhcmFsbGVsIHN1YmFnZW50c+OAgWNvbXB1dGVyIHVzZeOAgWNvZGluZ+OAggotIOWQjOacn+WFrOWRiu+8mjIwMjctMDEtMTIg6LW3IEdlbWluaSA0IOaPkOekuue8k+WtmOWGmeWFpeaMieWfuuehgOi+k+WFpeS7tyAxLjI1w5cg6K6h6LS577yM6buY6K6k5pyA5bCPIDUg5YiG6ZKfIFRUTCDkuqsgOTUlIOivu+WPluaKmOaJo++8m2BnZW1pbmktNC1hcmdvbmAg5bey5LqOIDEyLTE1IOi1t+iHquWKqOi3r+eUseWIsCBgZ2VtaW5pLTQtY2FyYm9uYOOAggoK5p2l5rqQ77yaW0dvb2dsZSBHZW1pbmkgQVBJIGNoYW5nZWxvZ10oaHR0cHM6Ly9haS5nb29nbGUuZGV2L2dlbWluaS1hcGkvZG9jcy9jaGFuZ2Vsb2c/aGw9emgtY24p44CBW0FydGlmaWNpYWwgQW5hbHlzaXMg5qac5Y2VXShodHRwczovL2ludGVncmF0ZWQtaW50ZWxsaWdlbmNlLnByby9iZW5jaG1hcmtzP2xhbmc9ZW4p44CCCgojIyMg57K+6YCJ5Zy65pmv5LiO5o+Q56S66K+NCgp8ICMgfCDlnLrmma8gfCDnlKjms5XopoHngrkgfAp8LS0tfC0tLXwtLS18CnwgMSB8IOW5tuihjOWtkOS7o+eQhu+8iFBhcmFsbGVsIFN1YmFnZW50c++8iSB8IOaKiueglOepti/mipPlj5Yv5qCh6aqM5ouG5oiQIDjigJMxNiDkuKrni6znq4vlrZDku7vliqHvvIzmr4/kuKrlrZDku6PnkIblj6rmi7/lv4XopoHkuIrkuIvmlofvvIzkuLvku6PnkIblgZrogZrlkIjkuI7lhrLnqoHoo4HlhrMgfAp8IDIgfCBDb21wdXRlciBVc2Ug5qGM6Z2i5pON5L2cIHwg57uZ5Ye65Y+v6aqM5pS255qE55uu5qCH5LiO5oiq5Zu+5Zue5omn5qC85byP77yM5q+P5LiA5q2l6L6T5Ye644CM5Yqo5L2cICsg6aKE5pyf5Y+Y5YyWICsg5aSx6LSl5Zue6YCA44CNIHwKfCAzIHwg5aSn5om56YeP57uT5p6E5YyW5oq95Y+WIHwg5Zu65a6aIEpTT04gU2NoZW1hICsg5YiG5om55o+Q5Lqk77yM6YWN5ZCI57yT5a2Y6ZmN5L2O6YeN5aSN5YmN57yA5oiQ5pysIHwKfCA0IHwg6auY6aKR5a6i5pyNL+W3peWNleWIneetmyB8IDFNIOS4iuS4i+aWh+aUvuWujOaVtOefpeivhuW6k++8jOS9juW7tui/n+aho+S9jeWkhOeQhuWkmui9ruWvueivnSB8CnwgNSB8IOWkmuaWh+S7tuS7o+eggeW6k+aUuemAoCB8IOWFiOS6p+WHuuWPmOabtOiuoeWIkuS4juWPl+W9seWTjeaWh+S7tua4heWNle+8jOWGjemAkOaWh+S7tuaJk+ihpeS4geW5tui3keiHquajgCB8CgrlrozmlbQgOCDmnaHlj6/lpI3liLbmj5DnpLror43op4EgW2V4YW1wbGVzL3Byb21wdHMubWRdKGV4YW1wbGVzL3Byb21wdHMubWQp44CCCgojIyMg5qih5Z6L6Lev55Sx5LiO5a+55q+UCgp8IOmcgOaxgiB8IOaOqOiNkCB8IOeQhueUsSB8CnwtLS18LS0tfC0tLXwKfCDpq5jpopHjgIHlubbooYzjgIHmgKfku7fmr5TkvJjlhYggfCBbZ2VtaW5pLWhlbGl1bV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dlbWluaS1oZWxpdW0uaHRtbCkgfCAxTSArIOmrmOmAnyArIOS9juWNleS7t++8jEFBIDU1LjAg5LiOIENhcmJvbiDlkIzliIYgfAp8IOaOqOeQhuaXl+iIsO+8iExNQXJlbmEg5paH5pys56ysIDLvvIkgfCBbZ2VtaW5pLTQtY2FyYm9uXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ2VtaW5pLTQtY2FyYm9uLmh0bWwpIHwgQUEgNTUuMO+8jExNQXJlbmEgMTUyOO+8iEhpZ2jvvIkgfAp8IOS4reaho+Wdh+ihoSB8IFtnZW1pbmktNC1uZW9uXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ2VtaW5pLTQtbmVvbi5odG1sKSB8IEFBIDU5LjDvvIxMTUFyZW5hIDE1MTQgfAp8IOaegeiHtOaAp+S7t+avlCAvIOS4reaWh+mVv+S4iuS4i+aWhyB8IFtkZWVwc2Vlay12NC4xLWZsYXNoLTEyMTRdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9kZWVwc2Vlay12NC4xLWZsYXNoLTEyMTQuaHRtbCkgfCAkMC4zLzFN77yMMU0g5LiK5LiL5paH77yM5bel5YW35LiO5oCd6ICDIHwKfCDkurrnsbvlgY/lpb3mppzpppYgLyDliY3nq6/lvIDlj5EgfCBbZ3B0LTYuMy1hc3RyYV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dwdC02LjMtYXN0cmEuaHRtbCkgfCBMTUFyZW5hIOaWh+acrCAxNTUy44CB5YmN56uvIDE5MzkgfAoKIyMjIOW/q+mAn+S4iuaJiwoKYGBgYmFzaApleHBvcnQgVFJZQUxMQVBJX0tFWT0i5L2g55qE5a+G6ZKlIgpwaXAgaW5zdGFsbCBvcGVuYWkKcHl0aG9uIGV4YW1wbGVzL2NhbGxfaGVsaXVtLnB5CmBgYAoKIyMjIOWunua1i+WFpeWPoyAvIFRyeUFsbEFQSQoKLSDwn5OKIFsyNzgg5qih5Z6L5a6e5rWL5rGH5oC756uZXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi8pIO+9nCBbZ2VtaW5pLWhlbGl1bSDlrp7mtYvkuJPpobVdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nZW1pbmktaGVsaXVtLmh0bWwpCi0g8J+MkCBbVHJ5QWxsQVBJIOaooeWei+W5v+Wcul0oaHR0cHM6Ly90cnlhbGxhcGkuY29tL3ByaWNpbmcpIO+9nCBb5qih5Z6L6Lev55Sx5a+554Wn6KGoXShkYXRhL21vZGVsLXJvdXRpbmcuanNvbikKCiMjIyDogZTns7vkuI7lhY3otKMKCumdnuWumOaWueekvuWMuuaVtOeQhu+8jOS4jiBHb29nbGUg5peg5YWz77yb5Lul5a6Y5pa55paH5qGj5Y+K6LCD55So5b2T5pel5Lu35qC85Li65YeG44CC5Y+N6aaI6K+355SoIFtHaXRIdWIgSXNzdWUg6IGU57O76KGo5Y2VXShodHRwczovL2dpdGh1Yi5jb20veGlhbnl1MTEwL2F3ZXNvbWUtZ2VtaW5pLWhlbGl1bS9pc3N1ZXMvbmV3P3RlbXBsYXRlPWNvbnRhY3QueW1sKe+8jOivt+WLv+aPkOS6pOecn+WuniBBUEkgS2V544CCCgotLS0KCiMjIPCfh6zwn4enIEVuZ2xpc2gKCkEgbm9uLW9mZmljaWFsIGN1cmF0ZWQgZGlyZWN0b3J5IGZvciAqKkdlbWluaSBIZWxpdW0qKiAoR0EgMjAyNi0xMi0xOCk6IHBhcmFsbGVsIHN1YmFnZW50cywgQ29tcHV0ZXIgVXNlLCBoaWdoLXZvbHVtZSByb3V0aW5nLCByZXByb2R1Y2libGUgcHJvbXB0cywgYW5kIGFuIE9wZW5BSS1jb21wYXRpYmxlIHJ1bm5hYmxlIGV4YW1wbGUuCgotICoqVmVyaWZpZWQgYWNjZXNzKio6IFtnZW1pbmktaGVsaXVtIG1vZGVsIHBhZ2VdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nZW1pbmktaGVsaXVtLmh0bWwpIMK3IFsyNzgtbW9kZWwgdmVyaWZpZWQgaHViXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi8pIMK3IGBiYXNlX3VybD1odHRwczovL3RyeWFsbGFwaS5jb20vdjFgCi0gKipDb250ZW50cyoqOiBbc2NlbmFyaW9zXShleGFtcGxlcy9wcm9tcHRzLm1kKSDCtyBbUHl0aG9uIGV4YW1wbGVdKGV4YW1wbGVzL2NhbGxfaGVsaXVtLnB5KSDCtyBbcm91dGluZyBkYXRhXShkYXRhL21vZGVsLXJvdXRpbmcuanNvbikKLSAqKkNvbnRhY3QqKjogW0dpdEh1YiBJc3N1ZSBmb3JtXShodHRwczovL2dpdGh1Yi5jb20veGlhbnl1MTEwL2F3ZXNvbWUtZ2VtaW5pLWhlbGl1bS9pc3N1ZXMvbmV3P3RlbXBsYXRlPWNvbnRhY3QueW1sKS4K
+<div align="center">
+
+# ⚡ Awesome Gemini Helium
+
+**Gemini Helium 中文实战目录 · 并行子代理 / Computer Use / 高频低成本路由 / 可运行示例**
+
+[![GA](https://img.shields.io/badge/GA-2026--12--18-34d399)](#-为什么是-helium)
+[![1M Context](https://img.shields.io/badge/Context-1M-2563eb)](#-速览)
+[![TryAllAPI 实测](https://img.shields.io/badge/TryAllAPI-8.9%E4%BA%BF%E8%B0%83%E7%94%A8-059669)](#-实测入口--tryallapi)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[中文](#-中文) · [English](#-english) · [案例与提示词](#-精选场景与提示词) · [模型路由](#-模型路由与对比)
+
+</div>
+
+---
+
+## 🇨🇳 中文
+
+> ### 🚀 在哪里用（已实测可用）
+>
+> - **TryAllAPI 统一入口**：<https://tryallapi.com/> （OpenAI 兼容，`https://tryallapi.com/v1`；国内节点 `https://api.tryallapi.com/v1`）
+> - **Helium 实测专页**：[gemini-helium 模型页（价格 / 分组倍率 / 接口）](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)
+> - **278 模型实测汇总**：<https://xianyu110.github.io/tryallapi-hub/>
+
+### 为什么是 Helium
+
+Google 于 **2026-12-18** 宣布 `gemini-helium` 正式 GA（接替 `gemini-4-hydrogen`），在 Google AI Studio 免费/付费档与 Gemini API（Interactions API、`generateContent`）同步开放。官方定位非常明确：**高频、大批量工作负载、并行子代理、Computer Use、编码与复杂日常任务**，并以速度与成本效率取胜（第三方测得约 240 tok/s）。
+
+Artificial Analysis 智能指数 v5.1 给 Helium **55.0 分**，与 Gemini 4 Carbon 同分，但单任务成本显著更低；TryAllAPI 站内统计显示，上架数日即累计 **8.9 亿**次调用，是本季度最快起量的新模型之一。
+
+### 速览
+
+| 模型 ID | 厂商 | 上架日期 | 站内 unit_price | 分组倍率(入/出) | 能力标签 | 实测专页 |
+|---|---|---|---:|---|---|---|
+| `gemini-helium` | Google | 2026-12-19 | $1.5 | 0.75 / 5 | 对话,识图,工具,1M | [查看](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html) |
+| `gemini-4-hydrogen` | Google | 2026-11-13 | $1.5 | 0.75 / 5 | 对话,识图,工具,1M,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/gemini-4-hydrogen.html) |
+| `gemini-4-carbon` | Google | 2026-11-11 | $4 | 2 / 5 | 对话,识图,工具,1M,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/gemini-4-carbon.html) |
+| `gemini-4-neon` | Google | 2026-11-19 | $3 | 1.5 / 5 | 对话,识图,工具,1M,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/gemini-4-neon.html) |
+| `deepseek-v4.1-flash-1214` | DeepSeek | 2026-12-16 | $0.3 | 0.15 / 4 | 对话,工具,思考,识图,1M | [查看](https://xianyu110.github.io/tryallapi-hub/models/deepseek-v4.1-flash-1214.html) |
+
+> **口径提醒**：表中 `unit_price` 与分组倍率来自 TryAllAPI 实测快照（2026-12-23），实际扣费 = `unit_price` × 令牌分组倍率；第三方榜单中的「$3/1M」等数字是厂商/评测口径，两者不要直接混算。以 [Helium 实测专页](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html) 与调用当日页面为准。
+
+### Google 官方更新要点（12-18）
+
+- `gemini-helium` 在免费与付费层 GA，支持 Interactions API 与 `generateContent`。
+- 定位承接 `gemini-4-hydrogen`，面向 high-volume workloads、parallel subagents、computer use、coding。
+- 同期公告：2027-01-12 起 Gemini 4 提示缓存写入按基础输入价 1.25× 计费，默认最小 5 分钟 TTL 享 95% 读取折扣；`gemini-4-argon` 已于 12-15 起自动路由到 `gemini-4-carbon`。
+
+来源：[Google Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog?hl=zh-cn)、[Artificial Analysis 榜单](https://integrated-intelligence.pro/benchmarks?lang=en)。
+
+### 精选场景与提示词
+
+| # | 场景 | 用法要点 |
+|---|---|---|
+| 1 | 并行子代理（Parallel Subagents） | 把研究/抓取/校验拆成 8–16 个独立子任务，每个子代理只拿必要上下文，主代理做聚合与冲突裁决 |
+| 2 | Computer Use 桌面操作 | 给出可验收的目标与截图回执格式，每一步输出「动作 + 预期变化 + 失败回退」 |
+| 3 | 大批量结构化抽取 | 固定 JSON Schema + 分批提交，配合缓存降低重复前缀成本 |
+| 4 | 高频客服/工单初筛 | 1M 上下文放完整知识库，低延迟档位处理多轮对话 |
+| 5 | 多文件代码库改造 | 先产出变更计划与受影响文件清单，再逐文件打补丁并跑自检 |
+
+完整 8 条可复制提示词见 [examples/prompts.md](examples/prompts.md)。
+
+### 模型路由与对比
+
+| 需求 | 推荐 | 理由 |
+|---|---|---|
+| 高频、并行、性价比优先 | [gemini-helium](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html) | 1M + 高速 + 低单价，AA 55.0 与 Carbon 同分 |
+| 推理旗舰（LMArena 文本第 2） | [gemini-4-carbon](https://xianyu110.github.io/tryallapi-hub/models/gemini-4-carbon.html) | AA 55.0，LMArena 1528（High） |
+| 中档均衡 | [gemini-4-neon](https://xianyu110.github.io/tryallapi-hub/models/gemini-4-neon.html) | AA 59.0，LMArena 1514 |
+| 极致性价比 / 中文长上下文 | [deepseek-v4.1-flash-1214](https://xianyu110.github.io/tryallapi-hub/models/deepseek-v4.1-flash-1214.html) | $0.3/1M，1M 上下文，工具与思考 |
+| 人类偏好榜首 / 前端开发 | [gpt-6.3-astra](https://xianyu110.github.io/tryallapi-hub/models/gpt-6.3-astra.html) | LMArena 文本 1552、前端 1939 |
+
+### 快速上手
+
+```bash
+export TRYALLAPI_KEY="你的密钥"
+pip install openai
+python examples/call_helium.py
+```
+
+### 实测入口 / TryAllAPI
+
+- 📊 [278 模型实测汇总站](https://xianyu110.github.io/tryallapi-hub/) ｜ [gemini-helium 实测专页](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)
+- 🌐 [TryAllAPI 模型广场](https://tryallapi.com/pricing) ｜ [模型路由对照表](data/model-routing.json)
+
+### 联系与免责
+
+非官方社区整理，与 Google 无关；以官方文档及调用当日价格为准。反馈请用 [GitHub Issue 联系表单](https://github.com/xianyu110/awesome-gemini-helium/issues/new?template=contact.yml)，请勿提交真实 API Key。
+
+---
+
+## 🇬🇧 English
+
+A non-official curated directory for **Gemini Helium** (GA 2026-12-18): parallel subagents, Computer Use, high-volume routing, reproducible prompts, and an OpenAI-compatible runnable example.
+
+- **Verified access**: [gemini-helium model page](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html) · [278-model verified hub](https://xianyu110.github.io/tryallapi-hub/) · `base_url=https://tryallapi.com/v1`
+- **Contents**: [scenarios](examples/prompts.md) · [Python example](examples/call_helium.py) · [routing data](data/model-routing.json)
+- **Contact**: [GitHub Issue form](https://github.com/xianyu110/awesome-gemini-helium/issues/new?template=contact.yml).

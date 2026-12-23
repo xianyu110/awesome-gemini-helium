@@ -1,1 +1,25 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnlKggT3BlbkFJIOWFvOWuueaOpeWPo+iwg+eUqCBnZW1pbmktaGVsaXVt44CCCgrnjq/looPlj5jph4/vvJoKICAgIFRSWUFMTEFQSV9LRVk95L2g55qEIFRyeUFsbEFQSSDlr4bpkqUKICAgIFRSWUFMTEFQSV9CQVNFX1VSTD1odHRwczovL3RyeWFsbGFwaS5jb20vdjEgICAjIOWbveWGheiKgueCue+8mmh0dHBzOi8vYXBpLnRyeWFsbGFwaS5jb20vdjEKCuivtOaYju+8muWunumZheaJo+i0uSA9IHVuaXRfcHJpY2Ugw5cg5Luk54mM5YiG57uE5YCN546H77yM6K+35Lul5qih5Z6L5a6e5rWL5LiT6aG15LiO6LCD55So5b2T5pel6aG16Z2i5Li65YeG44CCCiIiIgppbXBvcnQgb3MKZnJvbSBvcGVuYWkgaW1wb3J0IE9wZW5BSQoKY2xpZW50ID0gT3BlbkFJKAogICAgYXBpX2tleT1vcy5lbnZpcm9uWyJUUllBTExBUElfS0VZIl0sCiAgICBiYXNlX3VybD1vcy5lbnZpcm9uLmdldCgiVFJZQUxMQVBJX0JBU0VfVVJMIiwgImh0dHBzOi8vdHJ5YWxsYXBpLmNvbS92MSIpLAopCgpyZXNwID0gY2xpZW50LmNoYXQuY29tcGxldGlvbnMuY3JlYXRlKAogICAgbW9kZWw9ImdlbWluaS1oZWxpdW0iLAogICAgbWVzc2FnZXM9WwogICAgICAgIHsicm9sZSI6ICJzeXN0ZW0iLCAiY29udGVudCI6ICLkvaDmmK/kuKXosKjjgIHlj6/pqozor4HnmoTmioDmnK/liqnmiYvvvIzovpPlh7ropoHnu5nlh7rkvp3mja7jgIIifSwKICAgICAgICB7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogJ+aKiuS4gOS7vSAyMDAg6aG15oqA5pyv5paH5qGj5ouG5oiQIDEyIOS4queLrOeri+WtkOS7u+WKoeW5tuihjOaKveWPluimgeeCue+8jOi+k+WHuuS4u+S7o+eQhuaxh+aAu+ihqOS4juWGsueqgemhuea4heWNle+8m+WFiOe7meaJp+ihjOiuoeWIkid9LAogICAgXSwKKQpwcmludChyZXNwLmNob2ljZXNbMF0ubWVzc2FnZS5jb250ZW50KQo=
+#!/usr/bin/env python3
+"""用 OpenAI 兼容接口调用 gemini-helium。
+
+环境变量：
+    TRYALLAPI_KEY=你的 TryAllAPI 密钥
+    TRYALLAPI_BASE_URL=https://tryallapi.com/v1   # 国内节点：https://api.tryallapi.com/v1
+
+说明：实际扣费 = unit_price × 令牌分组倍率，请以模型实测专页与调用当日页面为准。
+"""
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["TRYALLAPI_KEY"],
+    base_url=os.environ.get("TRYALLAPI_BASE_URL", "https://tryallapi.com/v1"),
+)
+
+resp = client.chat.completions.create(
+    model="gemini-helium",
+    messages=[
+        {"role": "system", "content": "你是严谨、可验证的技术助手，输出要给出依据。"},
+        {"role": "user", "content": '把一份 200 页技术文档拆成 12 个独立子任务并行抽取要点，输出主代理汇总表与冲突项清单；先给执行计划'},
+    ],
+)
+print(resp.choices[0].message.content)

@@ -1,1 +1,52 @@
-IyBHZW1pbmkgSGVsaXVtIOWPr+WkjeeUqOaPkOekuuivje+8iDgg5p2h77yJCgo+IOaooeWei++8mmBnZW1pbmktaGVsaXVtYO+8iFvlrp7mtYvkuJPpobVdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nZW1pbmktaGVsaXVtLmh0bWwp77yJ77yMMU0g5LiK5LiL5paH77yM5pSv5oyBIGBvcGVuYWlgIC8gYGdlbWluaWAg56uv54K544CCCgojIyAxLiDlubbooYzlrZDku6PnkIbku7vliqHliIbop6MKYGBgCuWwhuOAjOiwg+eglCAyMCDkuKrnq57lk4HnmoTlrprku7fkuI7lip/og73jgI3mi4bmiJAgMjAg5Liq5LqS5LiN6YeN5Y+g55qE5a2Q5Luj55CG5Lu75Yqh44CCCuavj+S4quWtkOS7o+eQhuWPquaOpeaUtuW/heimgeS4iuS4i+aWh+WSjOe7n+S4gCBKU09OIFNjaGVtYe+8mwrovpPlh7rvvJrku7vliqHooajjgIHlrZDku6PnkIbmj5DnpLror43mqKHmnb/jgIHkuLvku6PnkIbogZrlkIjkuI7lhrLnqoHoo4HlhrPop4TliJnjgIIKYGBgCgojIyAyLiBDb21wdXRlciBVc2Ug5Y+v6aqM5pS25q2l6aqkCmBgYArnm67moIfmmK/lrozmiJDnvZHpobXooajljZXmj5DkuqTjgILmr4/kuIDmraXlhYjovpPlh7ogW+WKqOS9nCB8IOmihOacn+eVjOmdouWPmOWMliB8IOWksei0peWbnumAgF3vvIwK5omn6KGM5ZCO6ZmE5oiq5Zu+5qC46aqM54K577yb5LiN5b6X5Zyo56Gu6K6k6aG15YmN5o+Q5Lqk5LiN5Y+v6YCG5pON5L2c44CCCmBgYAoKIyMgMy4g5aSn5om56YeP57uT5p6E5YyW5oq95Y+WCmBgYArmjInnu5nlrpogU2NoZW1hIOS7jumVv+aWh+aho+S4reaKveWPluWunuS9k+S4juWFs+ezu++8jOWIhuaJueW5tuihjOWkhOeQhu+8mwrlkIzkuIDmibnmrKHlhoXkv53mjIHlrZfmrrXpobrluo/kuI7mnprkuL7lgLzkuIDoh7TvvIzovpPlh7ogSlNPTkwg5bm25qCH5rOo5Y6f5paH5L2N572u44CCCmBgYAoKIyMgNC4gMU0g5LiK5LiL5paH55+l6K+G5bqT6Zeu562UCmBgYArku4Xkvp3mja7kuIvmlrnmj5DkvpvnmoTnn6Xor4blupPlm57nrZTvvIzpgJDmnaHnu5nlh7ogW+e7k+iuuiB8IOWOn+aWh+auteiQvee8luWPtyB8IOe9ruS/oeW6pl3vvJsK55+l6K+G5bqT5pyq6KaG55uW5pe25piO56Gu5Zue562U44CM5pyq5om+5Yiw44CN77yM56aB5q2i6KGl5YaZ44CCCmBgYAoKIyMgNS4g5aSa5paH5Lu25Luj56CB5bqT5pS56YCgCmBgYArlhYjovpPlh7rlj5flvbHlk43mlofku7bmuIXljZXkuI7lj5jmm7TorqHliJLvvIzlho3pgJDmlofku7bnu5nlh7ogcGF0Y2jvvJsK5q+P5Liq5paH5Lu25pS55Yqo5ZCO5YiX5Ye65Y+v6L+Q6KGM55qE6aqM6K+B5ZG95Luk77yM5aSx6LSl5pe25Zue5rua6K+lIHBhdGNo44CCCmBgYAoKIyMgNi4g6auY6aKR5bel5Y2V5Yid562bCmBgYArmiorlt6XljZXliIbkuLogW+mAgOasvi/mlLnnrb4v5L+h5oGv5qC45a+5L+WFtuS7ll3vvIznu5nlh7rkvJjlhYjnuqfjgIHpnIDosIPnlKjnmoTlt6XlhbflkI3jgIEK5Lul5Y+K5piv5ZCm5Y+v6Ieq5Yqo6Zet546v77yb5LiN56Gu5a6a5pe257uf5LiA6L2s5Lq65bel5bm257uZ5Ye65Y6f5Zug44CCCmBgYAoKIyMgNy4g5o+Q56S657yT5a2Y5Y+L5aW95YmN57yACmBgYArmiorns7vnu5/mjIfku6TjgIHlt6XlhbflrprkuYnjgIHlm7rlrprnn6Xor4blupPmlL7lnKjmj5DnpLror43mnIDliY3pg6jlubbkv53mjIHpgJDlrZfkuI3lj5jvvIwK5Y+q5oqK5Yqo5oCB55So5oi36L6T5YWl5pS+5Zyo5pyr5bC+77yb6L6T5Ye65pS56YCg5YmN5ZCO55qE5YmN57yAL+WKqOaAgemDqOWIhuWIkuWIhuOAggpgYGAKCiMjIDguIOaIkOacrOS4juW7tui/n+i3r+eUseWvueavlApgYGAK6ZKI5a+55Lul5LiLIDUg57G76K+35rGC77yM5ZyoIGdlbWluaS1oZWxpdW0gLyBnZW1pbmktNC1jYXJib24gLyBnZW1pbmktNC1uZW9uIC8KZGVlcHNlZWstdjQuMS1mbGFzaC0xMjE0IOS5i+mXtOe7meWHuuaOqOiNkOi3r+eUseS4jueQhueUse+8jOW5tuagh+azqOmcgOimgeS6uuW3peWkjeaguOeahOWcuuaZr+OAggpgYGAK
+# Gemini Helium 可复用提示词（8 条）
+
+> 模型：`gemini-helium`（[实测专页](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)），1M 上下文，支持 `openai` / `gemini` 端点。
+
+## 1. 并行子代理任务分解
+```
+将「调研 20 个竞品的定价与功能」拆成 20 个互不重叠的子代理任务。
+每个子代理只接收必要上下文和统一 JSON Schema；
+输出：任务表、子代理提示词模板、主代理聚合与冲突裁决规则。
+```
+
+## 2. Computer Use 可验收步骤
+```
+目标是完成网页表单提交。每一步先输出 [动作 | 预期界面变化 | 失败回退]，
+执行后附截图核验点；不得在确认页前提交不可逆操作。
+```
+
+## 3. 大批量结构化抽取
+```
+按给定 Schema 从长文档中抽取实体与关系，分批并行处理；
+同一批次内保持字段顺序与枚举值一致，输出 JSONL 并标注原文位置。
+```
+
+## 4. 1M 上下文知识库问答
+```
+仅依据下方提供的知识库回答，逐条给出 [结论 | 原文段落编号 | 置信度]；
+知识库未覆盖时明确回答「未找到」，禁止补写。
+```
+
+## 5. 多文件代码库改造
+```
+先输出受影响文件清单与变更计划，再逐文件给出 patch；
+每个文件改动后列出可运行的验证命令，失败时回滚该 patch。
+```
+
+## 6. 高频工单初筛
+```
+把工单分为 [退款/改签/信息核对/其他]，给出优先级、需调用的工具名、
+以及是否可自动闭环；不确定时统一转人工并给出原因。
+```
+
+## 7. 提示缓存友好前缀
+```
+把系统指令、工具定义、固定知识库放在提示词最前部并保持逐字不变，
+只把动态用户输入放在末尾；输出改造前后的前缀/动态部分划分。
+```
+
+## 8. 成本与延迟路由对比
+```
+针对以下 5 类请求，在 gemini-helium / gemini-4-carbon / gemini-4-neon /
+deepseek-v4.1-flash-1214 之间给出推荐路由与理由，并标注需要人工复核的场景。
+```
