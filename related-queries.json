@@ -1,0 +1,69 @@
+{
+  "repo": "xianyu110/awesome-gemini-helium",
+  "section_title": "同类仓库",
+  "max_results": 30,
+  "readme_rows": 20,
+  "per_query": 15,
+  "min_stars": 10,
+  "max_age_days": 365,
+  "search_delay_seconds": 2.0,
+  "queries": [
+    "awesome gemini in:name,description",
+    "gemini helium in:name,description,readme",
+    "gemini api in:name,description",
+    "gemini cli in:name,description",
+    "gemini skills in:name,description",
+    "gemini prompts in:name,description",
+    "gemini mcp in:name,description",
+    "gemini agent in:name,description",
+    "gemini sdk in:name,description",
+    "gemini web in:name,description"
+  ],
+  "seeds": [
+    "google-gemini/gemini-cli",
+    "google-gemini/cookbook",
+    "GoogleCloudPlatform/generative-ai"
+  ],
+  "strong_keywords": [
+    "gemini",
+    "helium",
+    "nano-banana"
+  ],
+  "include_keywords": [
+    "gemini",
+    "helium",
+    "google ai",
+    "vertex ai",
+    "nano-banana"
+  ],
+  "exclude_keywords": [
+    "horoscope",
+    "astrology",
+    "zodiac",
+    "winklevoss",
+    "crypto",
+    "blockchain",
+    "nft",
+    "gemini protocol",
+    "gemini://",
+    "smolweb",
+    "small web",
+    "trading",
+    "exchange",
+    "claude",
+    "openai",
+    "chatgpt",
+    "codex",
+    "leak",
+    "system prompt",
+    "proxy",
+    "gateway",
+    "中转",
+    "拼车",
+    "qwen",
+    "deepseek"
+  ],
+  "exclude_owners": [
+    "xianyu110"
+  ]
+}
