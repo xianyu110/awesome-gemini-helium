@@ -1,13 +1,13 @@
 {
   "repo": "xianyu110/awesome-gemini-helium",
-  "updated_at": "2026-12-23T15:01:11Z",
+  "updated_at": "2026-12-24T06:42:35Z",
   "count": 16,
-  "total_stars": 230445,
+  "total_stars": 230971,
   "repos": [
     {
       "full_name": "google-gemini/gemini-cli",
       "html_url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110204,
+      "stars": 110220,
       "language": "TypeScript",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "topics": [
@@ -19,12 +19,12 @@
         "mcp-client",
         "mcp-server"
       ],
-      "pushed_at": "2026-12-22"
+      "pushed_at": "2026-12-24"
     },
     {
       "full_name": "PicoTrex/Awesome-Nano-Banana-images",
       "html_url": "https://github.com/PicoTrex/Awesome-Nano-Banana-images",
-      "stars": 24297,
+      "stars": 24301,
       "language": "",
       "description": "A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌, Gemini-2.5-flash-image based model. We also release Nano-consistent-150K openly to support the community's development of image generation and unified models(click to website to see our blog)",
       "topics": [
@@ -37,7 +37,7 @@
     {
       "full_name": "google-gemini/cookbook",
       "html_url": "https://github.com/google-gemini/cookbook",
-      "stars": 18303,
+      "stars": 18304,
       "language": "Jupyter Notebook",
       "description": "Examples and guides for using the Gemini API",
       "topics": [
@@ -49,7 +49,7 @@
     {
       "full_name": "GoogleCloudPlatform/generative-ai",
       "html_url": "https://github.com/GoogleCloudPlatform/generative-ai",
-      "stars": 18160,
+      "stars": 18163,
       "language": "Jupyter Notebook",
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "topics": [
@@ -75,7 +75,7 @@
     {
       "full_name": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
       "html_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-      "stars": 14142,
+      "stars": 14150,
       "language": "TypeScript",
       "description": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
       "topics": [
@@ -101,7 +101,7 @@
     {
       "full_name": "google-gemini/demolab",
       "html_url": "https://github.com/google-gemini/demolab",
-      "stars": 8424,
+      "stars": 8779,
       "language": "JavaScript",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "topics": [],
@@ -110,7 +110,7 @@
     {
       "full_name": "google-gemini/gemini-skills",
       "html_url": "https://github.com/google-gemini/gemini-skills",
-      "stars": 7845,
+      "stars": 7935,
       "language": "Python",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "topics": [
@@ -123,7 +123,7 @@
     {
       "full_name": "jacob-bd/gemini-notebook-mcp-cli",
       "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
-      "stars": 6772,
+      "stars": 6777,
       "language": "Python",
       "description": "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.",
       "topics": [],
@@ -132,19 +132,19 @@
     {
       "full_name": "google-gemini/gemini-api-cli",
       "html_url": "https://github.com/google-gemini/gemini-api-cli",
-      "stars": 5629,
+      "stars": 5667,
       "language": "Go",
       "description": "An (experimental) CLI for the Gemini API",
       "topics": [
         "gemini",
         "gemini-api"
       ],
-      "pushed_at": "2026-12-21"
+      "pushed_at": "2026-12-23"
     },
     {
       "full_name": "babaohuang/GeminiProChat",
       "html_url": "https://github.com/babaohuang/GeminiProChat",
-      "stars": 4935,
+      "stars": 4936,
       "language": "TypeScript",
       "description": "Minimal web UI for GeminiPro.",
       "topics": [
@@ -162,7 +162,7 @@
     {
       "full_name": "HanaokaYuzu/Gemini-API",
       "html_url": "https://github.com/HanaokaYuzu/Gemini-API",
-      "stars": 3931,
+      "stars": 3934,
       "language": "Python",
       "description": "✨ Reverse-engineered Python API for Google Gemini web app",
       "topics": [
@@ -212,7 +212,7 @@
     {
       "full_name": "vercel-labs/gemini-chatbot",
       "html_url": "https://github.com/vercel-labs/gemini-chatbot",
-      "stars": 1366,
+      "stars": 1367,
       "language": "TypeScript",
       "description": "Build your own generative UI chatbot using the Vercel AI SDK and Google Gemini",
       "topics": [
@@ -229,7 +229,7 @@
     {
       "full_name": "xsser/agx",
       "html_url": "https://github.com/xsser/agx",
-      "stars": 807,
+      "stars": 808,
       "language": "Python",
       "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
       "topics": [
