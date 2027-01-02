@@ -87,22 +87,22 @@ python examples/call_helium.py
 <!-- RELATED:START -->
 ## 🔭 同类仓库（每日自动更新）
 
-> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：gemini, helium, google ai, vertex ai, nano-banana），按星标排序自动更新；最近更新：**2027-01-01**。完整 14 个仓库数据见 [`related.json`](related.json)。
+> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：gemini, helium, google ai, vertex ai, nano-banana），按星标排序自动更新；最近更新：**2027-01-02**。完整 14 个仓库数据见 [`related.json`](related.json)。
 
 | 仓库 | 星标 | 语言 | 简介 |
 | --- | ---: | --- | --- |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,500 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your terminal. |
-| [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) | 24,337 | — | A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌… |
-| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18,361 | Jupyter Notebook | Examples and guides for using the Gemini API |
-| [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | 18,192 | Jupyter Notebook | Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform |
-| [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | 14,195 | TypeScript | 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images,… |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 12,325 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 8,911 | Python | Skills for the Gemini API, SDK and model/agent interactions |
-| [jacob-bd/gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | 6,815 | Python | Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protoc… |
-| [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | 6,355 | Go | An (experimental) CLI for the Gemini API |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,529 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your terminal. |
+| [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) | 24,340 | — | A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌… |
+| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18,368 | Jupyter Notebook | Examples and guides for using the Gemini API |
+| [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | 18,194 | Jupyter Notebook | Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform |
+| [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | 14,203 | TypeScript | 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images,… |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 12,530 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 9,003 | Python | Skills for the Gemini API, SDK and model/agent interactions |
+| [jacob-bd/gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | 6,819 | Python | Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protoc… |
+| [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | 6,473 | Go | An (experimental) CLI for the Gemini API |
 | [babaohuang/GeminiProChat](https://github.com/babaohuang/GeminiProChat) | 4,952 | TypeScript | Minimal web UI for GeminiPro. |
-| [HanaokaYuzu/Gemini-API](https://github.com/HanaokaYuzu/Gemini-API) | 3,960 | Python | ✨ Reverse-engineered Python API for Google Gemini web app |
-| [google-gemini/live-api-web-console](https://github.com/google-gemini/live-api-web-console) | 2,589 | TypeScript | A react-based starter app for using the Live API over websockets with Gemini |
+| [HanaokaYuzu/Gemini-API](https://github.com/HanaokaYuzu/Gemini-API) | 3,964 | Python | ✨ Reverse-engineered Python API for Google Gemini web app |
+| [google-gemini/live-api-web-console](https://github.com/google-gemini/live-api-web-console) | 2,590 | TypeScript | A react-based starter app for using the Live API over websockets with Gemini |
 | [glidea/banana-prompt-quicker](https://github.com/glidea/banana-prompt-quicker) | 2,400 | JavaScript | 🍌Awesome Prompts; Nano Banana；Banana Pro; Gemini；AI Studio；Prompt Quickly 数据打标请联系wx glidea123 (… |
 | [vercel-labs/gemini-chatbot](https://github.com/vercel-labs/gemini-chatbot) | 1,369 | TypeScript | Build your own generative UI chatbot using the Vercel AI SDK and Google Gemini |
 
